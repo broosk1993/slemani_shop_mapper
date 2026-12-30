@@ -54,6 +54,120 @@
    "since": "2026-12-30T20:07:37Z",
    "text": "کۆمپانیای عەلی سعید: floor unknown",
    "more": "Floor 0 was a default. Remove the level tag, or set it if you know the floor."
+  },
+  {
+   "node": 6534395487,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "Check: Bahman car service",
+   "more": "Older entry. No sign for it on the street photos, which doesn't prove it's gone. Keep unless you know it closed."
+  },
+  {
+   "node": 11534989969,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "Check: موتيل انيا",
+   "more": "Older entry. No sign for it on the street photos, which doesn't prove it's gone. Keep unless you know it closed."
+  },
+  {
+   "node": 9783292219,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "Check: موتيل باني خيلان",
+   "more": "Older entry, not checked against the photos."
+  },
+  {
+   "node": 14535484935,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "Check: ئەدەنە هاوس, first",
+   "more": "Same name as another point 59 m away. Phone and type differ, so probably two branches."
+  },
+  {
+   "node": 14535484940,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "Check: ئەدەنە هاوس, second",
+   "more": "The other one of the two."
+  },
+  {
+   "node": 14535484906,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "Check: unnamed shop (L12)",
+   "more": "Its sign is too blurry to read. Add the name if you know it."
+  },
+  {
+   "way": 1598653386,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "L8: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598653387,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "L10: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598789594,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R2: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598653395,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R9: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598653397,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R11: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668974,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R18: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668975,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R19: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668976,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R20: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668977,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R21: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668978,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R22: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668979,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R23: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668980,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R24: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598668981,
+   "since": "2026-12-30T20:20:13Z",
+   "text": "R25: floor count missing",
+   "more": "Add building:levels when you can see it."
   }
  ]
 }
