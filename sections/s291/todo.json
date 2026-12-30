@@ -150,6 +150,54 @@
    "since": "2026-12-30T20:48:49Z",
    "text": "L8: floors are under the wrong tag",
    "more": "It has level=6. Change the key to building:levels."
+  },
+  {
+   "node": 14535484935,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "ئەدەنە هاوس (blue board): phone ends in 2009",
+   "more": "Change to +964 770 046 2009. The 2059 on this list before was misread by Claude."
+  },
+  {
+   "node": 14535484940,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "ئەدەنە هاوس (dark board): 0770, not 0779",
+   "more": "Change to +964 770 153 5837;+964 770 046 2008"
+  },
+  {
+   "node": 14535484932,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "شەنگەبێری: wrong phone",
+   "more": "Change to +964 770 870 5151;+964 770 142 3260"
+  },
+  {
+   "node": 14535484938,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "ڕەوەند گرووپ: add its phone",
+   "more": "Add phone +964 773 476 7000. It stands on this shop's sign."
+  },
+  {
+   "node": 14535484939,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "ئۆرمان وود: remove the phone",
+   "more": "The number belongs to ڕەوەند گرووپ, one floor up."
+  },
+  {
+   "node": 14535484937,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "MOTEL SULI STAY: remove the phone",
+   "more": "The sign starts with 0775, not 0770, and the rest is too blurry to read."
+  },
+  {
+   "node": 14535484909,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "JOTUN: remove the phone",
+   "more": "Too small on the photo to confirm. Keep it only if you know it's right."
+  },
+  {
+   "node": 14535484913,
+   "since": "2026-12-30T21:00:09Z",
+   "text": "ژیانۆ: remove the phone",
+   "more": "Too blurry on the photo to confirm (139 or 119). Keep it only if you know it's right."
   }
  ]
 }
