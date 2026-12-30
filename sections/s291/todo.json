@@ -36,6 +36,12 @@
    "since": "2026-12-28T18:30:00Z",
    "text": "گۆڵدن دۆلار: hotel or currency exchange?",
    "more": "OSM says hotel, from your edit in July. The sign says currency exchange."
+  },
+  {
+   "way": 895224009,
+   "since": "2026-12-30T19:42:08Z",
+   "text": "گۆڵدن دۆلار is in OSM twice",
+   "more": "The building outline and the new shop point both carry it. In iD, remove the name and amenity tags from the outline and keep it as a building."
   }
  ]
 }
