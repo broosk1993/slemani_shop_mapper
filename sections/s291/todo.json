@@ -44,12 +44,6 @@
    "more": "The building outline and the new shop point both carry it. In iD, remove the name and amenity tags from the outline and keep it as a building."
   },
   {
-   "node": 14535484935,
-   "since": "2026-12-30T20:07:37Z",
-   "text": "ئەدەنە هاوس: phone is a digit short",
-   "more": "The sign reads 0770 046 2059 (+964 770 046 2059). Compare with the sign; if unsure, delete the phone."
-  },
-  {
    "node": 14535411300,
    "since": "2026-12-30T20:07:37Z",
    "text": "کۆمپانیای عەلی سعید: floor unknown",
@@ -66,24 +60,6 @@
    "since": "2026-12-30T20:20:13Z",
    "text": "Check: موتيل انيا",
    "more": "Older entry. No sign for it on the street photos, which doesn't prove it's gone. Keep unless you know it closed."
-  },
-  {
-   "node": 9783292219,
-   "since": "2026-12-30T20:20:13Z",
-   "text": "Check: موتيل باني خيلان",
-   "more": "Older entry, not checked against the photos."
-  },
-  {
-   "node": 14535484935,
-   "since": "2026-12-30T20:20:13Z",
-   "text": "Check: ئەدەنە هاوس, first",
-   "more": "Same name as another point 59 m away. Phone and type differ, so probably two branches."
-  },
-  {
-   "node": 14535484940,
-   "since": "2026-12-30T20:20:13Z",
-   "text": "Check: ئەدەنە هاوس, second",
-   "more": "The other one of the two."
   },
   {
    "node": 14535484906,
