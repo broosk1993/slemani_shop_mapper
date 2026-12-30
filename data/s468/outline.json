@@ -1,0 +1,448 @@
+{
+ "read_by": "Claude, on the satellite picture (Mapbox in iD), 30 Dec 2026",
+ "lean": [
+  0.5,
+  0.0
+ ],
+ "lean_note": "Metres east and north, per floor, from a roof down to its walls. Measured on YAAQUB GROUP: about 1 m of its east wall shows above the hotel, which is 2 floors lower. North not measured.",
+ "blocks": [
+  {
+   "side": "left",
+   "buildings": [
+    2
+   ],
+   "front": [
+    [
+     172.8,
+     39.4
+    ],
+    [
+     195.1,
+     38.1
+    ]
+   ],
+   "back": [
+    [
+     174.0,
+     57.8
+    ],
+    [
+     195.4,
+     56.5
+    ]
+   ],
+   "walls": [
+    [
+     172.8,
+     174.0
+    ],
+    [
+     195.1,
+     195.4
+    ]
+   ],
+   "note": "The grey canopy roof, read clearly. OpenStreetMap already has the petrol station as an area (435955959) with nearly the same edge."
+  },
+  {
+   "side": "right",
+   "buildings": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "front": [
+    [
+     35.8,
+     29.0
+    ],
+    [
+     44.6,
+     31.0
+    ],
+    [
+     52.4,
+     32.0
+    ],
+    [
+     74.7,
+     31.5
+    ],
+    [
+     87.2,
+     29.8
+    ],
+    [
+     98.9,
+     28.5
+    ],
+    [
+     107.7,
+     27.6
+    ],
+    [
+     120.6,
+     26.8
+    ]
+   ],
+   "back": [
+    [
+     34.2,
+     51.0
+    ],
+    [
+     128.4,
+     49.0
+    ]
+   ],
+   "walls": [
+    [
+     35.8,
+     34.2
+    ],
+    [
+     44.6,
+     43.9
+    ],
+    [
+     52.4,
+     52.8
+    ],
+    [
+     74.7,
+     75.4
+    ],
+    [
+     87.2,
+     87.5
+    ],
+    [
+     98.9,
+     99.8
+    ],
+    [
+     107.7,
+     110.0
+    ],
+    [
+     120.6,
+     128.4
+    ]
+   ],
+   "note": "Read clearly: 3|4, 4|5 and the outer wall of 8. 5|6 is not clear on the satellite picture (a white roof to 81 m, then darker strips to 88 m); it was measured from eight drive photos, with 3|4 and 4|5 as the ruler: the hotel's front is 11.5 m wide, give or take 1 m. Guesses: the depth of 7, and the back corner of 8, where a narrow lower part ends at 43 m.",
+   "fronts": {
+    "2": 29.3,
+    "3": 33.2,
+    "4": 31.7,
+    "5": 29.8,
+    "6": 28.3,
+    "7": 28.2,
+    "8": [
+     27.6,
+     26.8
+    ]
+   },
+   "backs": {
+    "2": 50.9,
+    "3": 50.3,
+    "4": 49.8,
+    "5": 49.2,
+    "6": 48.5,
+    "7": 34.2,
+    "8": [
+     49.8,
+     46.4
+    ]
+   }
+  }
+ ],
+ "own": [
+  {
+   "side": "left",
+   "building": 8,
+   "points": [
+    [
+     299.3,
+     56.0
+    ],
+    [
+     309.6,
+     54.8
+    ],
+    [
+     313.9,
+     93.3
+    ],
+    [
+     303.3,
+     94.1
+    ]
+   ],
+   "note": "Long white roof of the substation hall, read clearly."
+  },
+  {
+   "side": "left",
+   "building": 9,
+   "points": [
+    [
+     314.7,
+     44.7
+    ],
+    [
+     324.7,
+     42.7
+    ],
+    [
+     324.9,
+     49.1
+    ],
+    [
+     315.2,
+     50.0
+    ]
+   ],
+   "note": "Beside the gate of the substation, read clearly."
+  },
+  {
+   "side": "right",
+   "building": 10,
+   "points": [
+    [
+     141.5,
+     36.1
+    ],
+    [
+     153.0,
+     30.0
+    ],
+    [
+     155.0,
+     34.0
+    ],
+    [
+     161.1,
+     32.2
+    ],
+    [
+     167.1,
+     31.2
+    ],
+    [
+     172.6,
+     31.3
+    ],
+    [
+     177.9,
+     32.0
+    ],
+    [
+     183.4,
+     33.6
+    ],
+    [
+     187.7,
+     35.7
+    ],
+    [
+     190.4,
+     37.6
+    ],
+    [
+     190.8,
+     40.3
+    ],
+    [
+     189.3,
+     43.7
+    ],
+    [
+     183.8,
+     47.4
+    ],
+    [
+     176.3,
+     51.2
+    ],
+    [
+     163.3,
+     51.0
+    ],
+    [
+     158.1,
+     49.9
+    ],
+    [
+     149.1,
+     48.5
+    ]
+   ],
+   "note": "The tower (141 to 155 m) and the lower curved part are one outline. The script leans the whole outline by 8 floors, but the curved part is only about 4 floors high, so its points stand 2 m further west than its roof. The corner where the two parts meet lies in the shadow of the tower: guess."
+  },
+  {
+   "side": "right",
+   "building": 12,
+   "points": [
+    [
+     226.3,
+     33.5
+    ],
+    [
+     237.9,
+     33.0
+    ],
+    [
+     238.3,
+     37.2
+    ],
+    [
+     226.5,
+     37.7
+    ]
+   ],
+   "note": "Only the one clear roof in the walled lot. The sheds around it are left out."
+  },
+  {
+   "side": "right",
+   "building": 14,
+   "points": [
+    [
+     350.6,
+     36.2
+    ],
+    [
+     367.7,
+     36.3
+    ],
+    [
+     368.2,
+     50.3
+    ],
+    [
+     377.7,
+     54.4
+    ],
+    [
+     377.0,
+     57.8
+    ],
+    [
+     394.1,
+     70.8
+    ],
+    [
+     386.7,
+     80.6
+    ],
+    [
+     367.7,
+     65.6
+    ],
+    [
+     365.0,
+     68.0
+    ],
+    [
+     353.5,
+     68.3
+    ],
+    [
+     330.0,
+     81.4
+    ],
+    [
+     323.0,
+     73.4
+    ],
+    [
+     340.5,
+     57.6
+    ],
+    [
+     347.8,
+     52.1
+    ],
+    [
+     351.0,
+     50.5
+    ]
+   ],
+   "note": "Front part, middle and two wings, read clearly as one connected roof. The round yard and the separate parts behind it are left out."
+  }
+ ],
+ "later": [],
+ "guess": {
+  "left": [],
+  "right": [
+   5,
+   7,
+   8,
+   10,
+   12
+  ]
+ },
+ "street": "Malik Mahmud Ring Road",
+ "between": [
+  {
+   "side": "left",
+   "buildings": [
+    2
+   ],
+   "text": "between an unnamed side street and an unnamed side street"
+  },
+  {
+   "side": "left",
+   "buildings": [
+    8,
+    9
+   ],
+   "text": "after an unnamed side street"
+  },
+  {
+   "side": "right",
+   "buildings": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "before side street 120-77"
+  },
+  {
+   "side": "right",
+   "buildings": [
+    10,
+    12
+   ],
+   "text": "between side street 120-77 and side street 120-87"
+  },
+  {
+   "side": "right",
+   "buildings": [
+    14
+   ],
+   "text": "after side street 120-87"
+  }
+ ],
+ "words": {
+  "left": "north side",
+  "right": "south side",
+  "from": "west"
+ },
+ "remarks": {
+  "L4": "OpenStreetMap has 4 floors; the front has no windows to check that.",
+  "R2": "The sign کۆمپانیای بناغە is painted on its side wall. It may be only an advert.",
+  "R5": "Its east wall comes from the photos, not from the satellite picture: 11.5 m from the wall of YAAQUB, give or take 1 m.",
+  "R7": "Low shops, depth guessed.",
+  "R12": "Hidden behind a wall in every photo. Leave it out if you are not sure."
+ },
+ "open": [
+  "The satellite picture shows a low house at right 208 to 221 m. In the photos of July and October 2026 that place is a car park, so it isn't drawn.",
+  "The corner building after the side street at left 390 m (408 to 436 m in OpenStreetMap, 1579866996) is past this section. Vanya Home was in it in July 2026; since October it is wrapped in scaffolding."
+ ]
+}

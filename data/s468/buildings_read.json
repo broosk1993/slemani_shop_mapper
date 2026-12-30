@@ -1,0 +1,587 @@
+[
+ {
+  "side": "left",
+  "order": 1,
+  "what": "gap",
+  "from_m": -30,
+  "to_m": 172,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_01",
+   "left_02",
+   "left_03"
+  ],
+  "sure": true,
+  "note": "Open field, then the side street before the petrol station."
+ },
+ {
+  "side": "left",
+  "order": 2,
+  "what": "building",
+  "from_m": 172,
+  "to_m": 196,
+  "name": "بەنزینخانەی کوردستان",
+  "kind": "roof",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#5b9bc4",
+  "osm_way": null,
+  "shops": [
+   11
+  ],
+  "extra": [],
+  "photos": [
+   "left_03",
+   "left_04"
+  ],
+  "sure": true,
+  "note": "Canopy of the petrol station. Its two-floor office stands behind it, away from the road, and is not in this list."
+ },
+ {
+  "side": "left",
+  "order": 3,
+  "what": "gap",
+  "from_m": 196,
+  "to_m": 208,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_04"
+  ],
+  "sure": true,
+  "note": "Way out of the petrol station."
+ },
+ {
+  "side": "left",
+  "order": 4,
+  "what": "building",
+  "from_m": 208,
+  "to_m": 227,
+  "name": "",
+  "kind": "retail",
+  "floors": 4,
+  "floors_sure": false,
+  "colour": "#8a4034",
+  "osm_way": 893346470,
+  "shops": [
+   15
+  ],
+  "extra": [],
+  "photos": [
+   "left_04"
+  ],
+  "sure": true,
+  "note": "Red furniture store. Floors as in OpenStreetMap; the front has no windows to count."
+ },
+ {
+  "side": "left",
+  "order": 5,
+  "what": "gap",
+  "from_m": 227,
+  "to_m": 231,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_04"
+  ],
+  "sure": true,
+  "note": "Narrow alley."
+ },
+ {
+  "side": "left",
+  "order": 6,
+  "what": "building",
+  "from_m": 231,
+  "to_m": 272,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#2c55a5",
+  "osm_way": 1579865910,
+  "shops": [
+   16,
+   22,
+   23,
+   26
+  ],
+  "extra": [],
+  "photos": [
+   "left_04",
+   "left_05"
+  ],
+  "sure": true,
+  "note": "Low blue row with four shops side by side."
+ },
+ {
+  "side": "left",
+  "order": 7,
+  "what": "gap",
+  "from_m": 272,
+  "to_m": 299,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_05"
+  ],
+  "sure": true,
+  "note": "Yard and an unnamed side street, then the yellow wall of the power station."
+ },
+ {
+  "side": "left",
+  "order": 8,
+  "what": "building",
+  "from_m": 299,
+  "to_m": 311,
+  "name": "",
+  "kind": "yes",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#d8ae52",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_05"
+  ],
+  "sure": false,
+  "note": "Yellow hall of the electricity substation, behind the wall. Only its upper part shows from the road."
+ },
+ {
+  "side": "left",
+  "order": 9,
+  "what": "building",
+  "from_m": 314,
+  "to_m": 325,
+  "name": "",
+  "kind": "yes",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#cfae6b",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_06"
+  ],
+  "sure": true,
+  "note": "Gatehouse of the electricity substation, beside its gate."
+ },
+ {
+  "side": "left",
+  "order": 10,
+  "what": "gap",
+  "from_m": 325,
+  "to_m": 410,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_06",
+   "left_07"
+  ],
+  "sure": true,
+  "note": "Wall and open-air equipment of the electricity substation, a small kiosk at the road, then the side street at about 390 m. The block after it goes on: its corner building (408 m, wrapped in scaffolding since October 2026, Vanya Home before that) belongs to the next section."
+ },
+ {
+  "side": "right",
+  "order": 1,
+  "what": "gap",
+  "from_m": -30,
+  "to_m": 35,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_01"
+  ],
+  "sure": true,
+  "note": "Slip road, then a walled yard with a shed and parked cars. A YAAQUB advert stands on its wall."
+ },
+ {
+  "side": "right",
+  "order": 2,
+  "what": "building",
+  "from_m": 35,
+  "to_m": 44,
+  "name": "",
+  "kind": "house",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#c98f64",
+  "osm_way": null,
+  "shops": [
+   32
+  ],
+  "extra": [],
+  "photos": [
+   "right_01"
+  ],
+  "sure": false,
+  "note": "Orange and beige house. The painted sign of number 32 is on its side wall, over the yard. Red letters on its roof read کۆمپانیای یەعقوب, an older sign of the company next door."
+ },
+ {
+  "side": "right",
+  "order": 3,
+  "what": "building",
+  "from_m": 44,
+  "to_m": 52,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#d9d7d0",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_01",
+   "right_02"
+  ],
+  "sure": true,
+  "note": "White low building with a round front and a railing on the roof."
+ },
+ {
+  "side": "right",
+  "order": 4,
+  "what": "building",
+  "from_m": 53,
+  "to_m": 75,
+  "name": "",
+  "kind": "office",
+  "floors": 7,
+  "floors_sure": true,
+  "colour": "#77777a",
+  "osm_way": null,
+  "shops": [
+   40
+  ],
+  "extra": [],
+  "photos": [
+   "right_01",
+   "right_02"
+  ],
+  "sure": true,
+  "note": "Tall grey and white building of YAAQUB GROUP."
+ },
+ {
+  "side": "right",
+  "order": 5,
+  "what": "building",
+  "from_m": 75,
+  "to_m": 88,
+  "name": "HOTEL ALMAZ STAR",
+  "kind": "hotel",
+  "floors": 5,
+  "floors_sure": true,
+  "colour": "#e0d9c0",
+  "osm_way": null,
+  "shops": [
+   39
+  ],
+  "extra": [
+   {
+    "name": "Alpha House",
+    "tag": "shop=trade",
+    "floor": "0",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "right_01",
+   "right_02"
+  ],
+  "sure": true,
+  "note": "Hotel with a cream front; three rows of windows over a glass floor and the ground floor."
+ },
+ {
+  "side": "right",
+  "order": 6,
+  "what": "building",
+  "from_m": 88,
+  "to_m": 99,
+  "name": "",
+  "kind": "commercial",
+  "floors": 3,
+  "floors_sure": false,
+  "colour": "#b9a88c",
+  "osm_way": null,
+  "shops": [
+   41
+  ],
+  "extra": [],
+  "photos": [
+   "right_02"
+  ],
+  "sure": true,
+  "note": "House with arches; the workshop is on its ground floor."
+ },
+ {
+  "side": "right",
+  "order": 7,
+  "what": "building",
+  "from_m": 99,
+  "to_m": 107,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#8d8c88",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "شوێنکاری مام فائق",
+    "tag": "shop=car_repair",
+    "floor": "0",
+    "sure": true
+   },
+   {
+    "name": "",
+    "tag": "shop=yes",
+    "floor": "0",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "right_02"
+  ],
+  "sure": false,
+  "note": "Low shops with their signs in front, and behind them a grey building without windows, with water tanks on its roof. The satellite picture still shows a yard there. The two shops are a car body shop and, beside the workshop, one with a new board since autumn 2026 (مریشکۆ in July)."
+ },
+ {
+  "side": "right",
+  "order": 8,
+  "what": "building",
+  "from_m": 107,
+  "to_m": 124,
+  "name": "",
+  "kind": "commercial",
+  "floors": 3,
+  "floors_sure": false,
+  "colour": "#454548",
+  "osm_way": null,
+  "shops": [
+   43
+  ],
+  "extra": [
+   {
+    "name": "",
+    "tag": "shop=yes",
+    "floor": "0",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "right_02",
+   "right_03"
+  ],
+  "sure": true,
+  "note": "Dark box of NEON COMPANY with a metal hall behind it. The narrow part on the side of the workshop was مێگا فیڵد (Mega Field) until August 2026; since October a white board hangs there."
+ },
+ {
+  "side": "right",
+  "order": 9,
+  "what": "gap",
+  "from_m": 124,
+  "to_m": 141,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_03"
+  ],
+  "sure": true,
+  "note": "Side street 120-77."
+ },
+ {
+  "side": "right",
+  "order": 10,
+  "what": "building",
+  "from_m": 141,
+  "to_m": 193,
+  "name": "تەلاری B&R",
+  "kind": "commercial",
+  "floors": 8,
+  "floors_sure": true,
+  "colour": "#3f7f8f",
+  "osm_way": null,
+  "shops": [
+   47,
+   49,
+   53,
+   54
+  ],
+  "extra": [
+   {
+    "name": "",
+    "tag": "amenity=clinic",
+    "floor": "",
+    "sure": false
+   },
+   {
+    "name": "Frutela",
+    "tag": "amenity=cafe",
+    "floor": "0",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "right_03",
+   "right_04"
+  ],
+  "sure": true,
+  "note": "Glass front with a tower of white bands. تەلاری B&R stands over the door; B&R DENTAL CENTER is the biggest sign on it."
+ },
+ {
+  "side": "right",
+  "order": 11,
+  "what": "gap",
+  "from_m": 193,
+  "to_m": 225,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_04"
+  ],
+  "sure": true,
+  "note": "Car park with a small guard cabin. The satellite picture still shows a low house here at 208 to 221 m; it is gone in the photos of July and October 2026."
+ },
+ {
+  "side": "right",
+  "order": 12,
+  "what": "building",
+  "from_m": 225,
+  "to_m": 239,
+  "name": "",
+  "kind": "house",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#b5b0a5",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_04"
+  ],
+  "sure": false,
+  "note": "Low house and sheds behind a grey block wall."
+ },
+ {
+  "side": "right",
+  "order": 13,
+  "what": "gap",
+  "from_m": 239,
+  "to_m": 325,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_05",
+   "right_06"
+  ],
+  "sure": true,
+  "note": "Side street 120-87, then the wall and the open ground of the school, with the footbridge at about 315 m."
+ },
+ {
+  "side": "right",
+  "order": 14,
+  "what": "building",
+  "from_m": 325,
+  "to_m": 394,
+  "name": "",
+  "kind": "yes",
+  "floors": 3,
+  "floors_sure": false,
+  "colour": "#b8ab91",
+  "osm_way": null,
+  "shops": [
+   58
+  ],
+  "extra": [
+   {
+    "name": "",
+    "tag": "amenity=school",
+    "floor": "",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "right_06",
+   "right_07"
+  ],
+  "sure": true,
+  "note": "School. The front part with the sign stands at 350 to 368 m; two wings go back from it on both sides."
+ },
+ {
+  "side": "right",
+  "order": 15,
+  "what": "gap",
+  "from_m": 394,
+  "to_m": 410,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Wall of the school up to the next side street."
+ }
+]
