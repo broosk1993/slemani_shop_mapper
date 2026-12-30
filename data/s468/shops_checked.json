@@ -1,36 +1,10 @@
 [
  {
-  "id": "s468_L01",
-  "side": "left",
-  "lat": 35.5855199,
-  "lon": 45.4275629,
-  "existing_node": null,
-  "name": "بەنزینخانەی کوردستان",
-  "name:ckb": "بەنزینخانەی کوردستان",
-  "name:ar": "",
-  "name:en": "KURDISTAN OIL",
-  "tag": "amenity=fuel",
-  "level": "0",
-  "phone": "",
-  "mapillary": "962777896416616",
-  "check_date": "2026-11-09",
-  "addr:street": "شەقامی بازنەیی مەلیک مەحمود",
-  "addr:street:en": "Malik Mahmud Ring Road",
-  "addr:city": "سلێمانی",
-  "addr:postcode": "46001",
-  "sure": true,
-  "signs": [
-   11
-  ],
-  "ask": "OpenStreetMap already has this petrol station as an area (way 435955959). Better to update that area than to add a point?",
-  "note": "Signs #11 | Kurdish name on the roof of the canopy, KURDISTAN OIL on its edge."
- },
- {
   "id": "s468_L02",
   "side": "left",
   "lat": 35.5855026,
   "lon": 45.4279912,
-  "existing_node": null,
+  "existing_node": 7240902227,
   "name": "هۆم ستایڵ",
   "name:ckb": "هۆم ستایڵ",
   "name:ar": "",
@@ -60,7 +34,7 @@
    21,
    31
   ],
-  "ask": "OpenStreetMap has a point \"DOGTAS exclusive\" (7240902227) near the petrol station. Is it this store under its brand name? The front shows DOĞTAŞ exclusive largest, HOME STYLE / هۆم ستایڵ is the store's own name.",
+  "ask": "Updates the older point \"DOGTAS exclusive\" (7240902227), which stands about 30 m further west. The brand DOĞTAŞ is the biggest sign on this store. Same store?",
   "note": "Signs #15, #5, #7, #8, #9, #10, #12, #13, #14, #18, #19, #21, #31 | Furniture store over several floors. The biggest sign is the brand DOĞTAŞ exclusive; lova sleep and KIDS FURNITURE are on the same front. HOME STYLE stands at the door and in the house logo."
  },
  {
@@ -567,32 +541,5 @@
   "signs": [],
   "ask": "Is it a cafe or a juice bar? And is it one place together with Filip & Marcus?",
   "note": "Green round sign with two glasses, name clear, also on the big sunshade over the tables. The post at the street has the two names one above the other (photo 27912947178298220), and both stand side by side on the round plate on the glass, at the far end of the B&R building. The window says BAKERY and COFFEE. Both still there on 9 November 2026. No cut-out of its sign."
- },
- {
-  "id": "s468_R16",
-  "side": "right",
-  "lat": 35.5846957,
-  "lon": 45.4295448,
-  "existing_node": null,
-  "name": "ئامادەیی بازرگانی (جمال بابان) (ئێواران)ی کوڕان",
-  "name:ckb": "ئامادەیی بازرگانی (جمال بابان) (ئێواران)ی کوڕان",
-  "name:ar": "",
-  "name:en": "",
-  "tag": "amenity=school",
-  "level": "",
-  "phone": "",
-  "mapillary": "2965359537138983",
-  "check_date": "2026-11-09",
-  "addr:street": "شەقامی بازنەیی مەلیک مەحمود",
-  "addr:street:en": "Malik Mahmud Ring Road",
-  "addr:city": "سلێمانی",
-  "addr:postcode": "46001",
-  "sure": true,
-  "signs": [
-   58,
-   57
-  ],
-  "ask": "Which floor? It has the whole building. OpenStreetMap already has a school as an area here (way 1339507895), with another name: evening commercial school, mixed. This sign says boys. Update the area, or is it a second school?",
-  "note": "Signs #58, #57 | All lines are clear in the photos of 23 July 2026. The top line is the education office of the west of the city (بەڕێوەبەرێتی پەروەردەی ڕۆژئاوا)."
  }
 ]

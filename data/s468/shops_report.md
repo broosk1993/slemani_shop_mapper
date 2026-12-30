@@ -33,3 +33,8 @@ Two places have changed since the summer, so their old names are not in the list
 ## In the pictures of this section
 - right_02 at 90 m and right_03 at 130 m: the photos of 27 August 2026 (1038471889031118 and 1607465471123598) show the other side of the road.
 - left at 270 m: the box of sign #16 (Lovan) in the photo of 9 November sits on the sign of Afreen Sweets.
+
+## Changed by Claude, 30 Dec 2026
+- Left out: #11 بەنزینخانەی کوردستان, because OSM has the petrol station as an area (way 435955959, same name), and #58, the school, because OSM has it as an area too (way 1339507895); its name is on the home page to compare.
+- s468_L02 (Home Style) updates the older OSM point "DOGTAS exclusive".
+- 20 shops now: 14 sure, 6 not.
