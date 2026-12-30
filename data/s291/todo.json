@@ -42,6 +42,18 @@
    "since": "2026-12-30T19:42:08Z",
    "text": "گۆڵدن دۆلار is in OSM twice",
    "more": "The building outline and the new shop point both carry it. In iD, remove the name and amenity tags from the outline and keep it as a building."
+  },
+  {
+   "node": 14535484935,
+   "since": "2026-12-30T20:07:37Z",
+   "text": "ئەدەنە هاوس: phone is a digit short",
+   "more": "The sign reads 0770 046 2059 (+964 770 046 2059). Compare with the sign; if unsure, delete the phone."
+  },
+  {
+   "node": 14535411300,
+   "since": "2026-12-30T20:07:37Z",
+   "text": "کۆمپانیای عەلی سعید: floor unknown",
+   "more": "Floor 0 was a default. Remove the level tag, or set it if you know the floor."
   }
  ]
 }
