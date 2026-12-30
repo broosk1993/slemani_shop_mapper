@@ -168,6 +168,12 @@
    "since": "2026-12-30T20:20:13Z",
    "text": "R25: floor count missing",
    "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598653386,
+   "since": "2026-12-30T20:48:49Z",
+   "text": "L8: floors are under the wrong tag",
+   "more": "It has level=6. Change the key to building:levels."
   }
  ]
 }
