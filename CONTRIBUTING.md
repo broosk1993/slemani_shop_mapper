@@ -20,7 +20,7 @@ Every shop street goes through four pairs of hands. Choose the part that suits y
 | **[198](https://rawazrauf.github.io/slemani_shop_mapper/claim.html?s=198)**, Ring Road at Galawezh: done, 37 buildings, 68 shops | [rawaz85](https://www.mapillary.com/app/user/rawaz85) | Rawaz, with Gemini and Claude | [Rawaz](https://www.openstreetmap.org/user/Rawaz) |
 | **[291](https://rawazrauf.github.io/slemani_shop_mapper/claim.html?s=291)**, Ring Road at Motel Melad: in progress, 28 of 30 buildings, 0 of 52 shops | [rawaz85](https://www.mapillary.com/app/user/rawaz85) | Rawaz, with Gemini and Claude | [Rawaz](https://www.openstreetmap.org/user/Rawaz) |
 | **[468](https://rawazrauf.github.io/slemani_shop_mapper/claim.html?s=468)**, Ring Road at B&R Dental Center: being prepared since 30 December | [rawaz85](https://www.mapillary.com/app/user/rawaz85) | [ArinFaraj](https://github.com/ArinFaraj) | not started |
-| **[588](https://rawazrauf.github.io/slemani_shop_mapper/claim.html?s=588)**, Ring Road at Shar Hospital: being prepared since 30 December | [rawaz85](https://www.mapillary.com/app/user/rawaz85) | [mhmd-azeez](https://github.com/mhmd-azeez) | not started |
+| **[588](https://rawazrauf.github.io/slemani_shop_mapper/claim.html?s=588)**, Ring Road at Shar Hospital: prepared, 0 of 5 buildings, 0 of 36 shops in OSM | [rawaz85](https://www.mapillary.com/app/user/rawaz85) | [mhmd-azeez](https://github.com/mhmd-azeez) | not started |
 
 ## Rules for everyone
 - **Never copy anything from Google Maps or another map,** not even a name or a phone number. Use only the street photos, signs you've seen yourself, and what OpenStreetMap already has.

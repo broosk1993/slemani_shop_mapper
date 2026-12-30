@@ -1,0 +1,29 @@
+{
+ "title": "Ring Road at Shar Hospital",
+ "first": [
+  {
+   "way": 912494686,
+   "since": "2026-12-30T13:29:00Z",
+   "text": "Delete the small outline suli smile center",
+   "more": "It lies about 40 m too far west, on the curved building. The real building (R5) and the shop Suli Smile Center come from here."
+  },
+  {
+   "way": 911571963,
+   "since": "2026-12-30T13:29:00Z",
+   "text": "Delete the small outline shexan pharmacy",
+   "more": "It lies on the parking lane. The shop دەرمانخانەی شێخان comes from here, in the grey tower (R4)."
+  },
+  {
+   "way": 912494685,
+   "since": "2026-12-30T13:29:00Z",
+   "text": "Delete the small outline Planet Gym",
+   "more": "It covers the east end of Shekhan Mall (R8). The gym has a point of its own there (6354195288). Is it still open?"
+  },
+  {
+   "way": 911571485,
+   "since": "2026-12-30T13:29:00Z",
+   "text": "Nail salon at the back of Shekhan Mall: outline to point",
+   "more": "In iD: right-click the outline, Extract, then delete the outline. The point keeps its details."
+  }
+ ]
+}
