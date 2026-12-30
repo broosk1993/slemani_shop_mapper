@@ -139,6 +139,8 @@
 {"g": "Services & offices", "l": "Motel", "t": {"tourism": "motel"}},
 {"g": "Other shops", "l": "Second-hand goods", "t": {"shop": "second_hand"}},
 {"g": "Services & offices", "l": "Key cutter", "t": {"craft": "key_cutter"}},
+{"g": "Services & offices", "l": "Sign maker", "t": {"craft": "signmaker"}},
+{"g": "Services & offices", "l": "Courier (parcels)", "t": {"office": "courier"}},
 {"g": "Other shops", "l": "Security systems, cameras", "t": {"shop": "security"}},
 {"g": "Food & drink", "l": "Bar", "t": {"amenity": "bar"}},
 {"g": "Home & building", "l": "Flooring", "t": {"shop": "flooring"}},
