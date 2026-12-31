@@ -2,28 +2,28 @@
  "title": "Ring Road at Shar Hospital",
  "first": [
   {
-   "way": 912494686,
-   "since": "2026-12-30T13:29:00Z",
-   "text": "Delete the small outline suli smile center",
-   "more": "It lies about 40 m too far west, on the curved building. The real building (R5) and the shop Suli Smile Center come from here."
+   "node": 14536309487,
+   "since": "2026-12-31T05:00:00Z",
+   "text": "برنجی مەحمود: check the phone number",
+   "more": "Uploaded as 0771 990 8575. In the photos it looks like 0771 890 8575, but it's small and blurred. Zoom in on photo 2291525991654939."
   },
   {
-   "way": 911571963,
-   "since": "2026-12-30T13:29:00Z",
-   "text": "Delete the small outline shexan pharmacy",
-   "more": "It lies on the parking lane. The shop دەرمانخانەی شێخان comes from here, in the grey tower (R4)."
+   "node": 5132232728,
+   "since": "2026-12-31T05:00:00Z",
+   "text": "Suli Smile Center: floor missing",
+   "more": "It has no level tag. The preparation had level 3; check it on the photo."
   },
   {
-   "way": 912494685,
-   "since": "2026-12-30T13:29:00Z",
-   "text": "Delete the small outline Planet Gym",
-   "more": "It covers the east end of Shekhan Mall (R8). The gym has a point of its own there (6354195288). Is it still open?"
+   "node": 14536309484,
+   "since": "2026-12-31T05:00:00Z",
+   "text": "LAVENDER center: floor missing",
+   "more": "It has no level tag. The preparation had level 5; check it on the photo."
   },
   {
-   "way": 911571485,
-   "since": "2026-12-30T13:29:00Z",
-   "text": "Nail salon at the back of Shekhan Mall: outline to point",
-   "more": "In iD: right-click the outline, Extract, then delete the outline. The point keeps its details."
+   "node": 6354195288,
+   "since": "2026-12-31T05:00:00Z",
+   "text": "Planet GYM is in OSM twice",
+   "more": "The other point is Planet Gym Slemany, about 56 m away. Keep the one that is in the right place."
   }
  ]
 }
