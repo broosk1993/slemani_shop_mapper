@@ -26,8 +26,7 @@ Jobs "osm shops and streets", "shop signs", "front photos" (also with `198 drive
 ## Where the work stands (30 Dec 2026)
 The home page shows it live: https://rawazrauf.github.io/slemani_shop_mapper/ . It reads OSM each time. By-hand jobs come from `data/<id>/todo.json`; `publish_section.py` copies it and keeps the list of sections.
 - Section 198 is finished (30 Dec, 14:49, all 37 buildings and 68 shops read back). Box for OSM: `45.3939 35.5761 45.4016 35.5818`.
-- Section 291: 28 of 30 buildings in OSM, R1 and R2 can go up, then 52 shops, ZIRAK DECOR first. 12 buildings have no floor count. Box: `45.4042 35.5788 45.4102 35.5822`. `road.geojson` is 255 m, the claim map still says 212. What was wrong and how it was settled: `data/s291/front_report.md`, `checked.md`.
-- **Section 588 (Shar Hospital), prepared by mhmd-azeez, published 30 Dec, 19:35:** 5 buildings (R3, R4, R5, R6, R8), 36 shops, nothing in OSM yet. Box: `45.4372 35.5784 45.4440 35.5824`. What was repaired and why: `data/s588/checked.md`, `front_report.md` part 6. R3 (curved building) is a guess in depth. Four small OSM outlines by others lie in the way (`todo.json`).
+- **Sections 291 and 588 are finished (31 Dec),** each with its release. After the fixes: `sync_shops.py`, `address_check.py`, then `release_section.py`.
 - **Section 468 (B&R Dental Center), prepared by ArinFaraj, published 30 Dec, 20:40:** 13 buildings, 20 shops, nothing in OSM yet. Box: `45.4240 35.5826 45.4314 35.5874`. His outlines needed no change; petrol station and school are areas in OSM, so they aren't points. `data/s468/checked.md`.
 - **Section 128, Goran216 (issue 14), approved 30 Dec, 20:27:** 454 m after lengthening, 56 cut-outs. 501 photos (347 of them on the right side on one day), so the camera step takes much longer than usual.
 - **Idea from ArinFaraj, not built:** the drive job picks the day that covers most, which on the Ring Road is the far lane. The drives on the slip roads (24 June right side, 9 November left side) pass right in front of the shops and answered most of his open questions.
@@ -52,6 +51,9 @@ The home page shows it live: https://rawazrauf.github.io/slemani_shop_mapper/ . 
 
 - **Repairs after Arin Abdulmajeed's notes (30 Dec):** `next_step.py` names only the preparer's own files under SAVE (before, `cameras.json`, `job.json` and newer sheets went along, and `check_road.py` refuses them), no longer cuts the history of a whole copy, stops at finished sections, and `stuck.md` can't hand on a step that was hardly begun. An unknown floor stays empty with the question "Which floor?" in `ask`; before, it became 0. Missed shops go into `note` after `MISSED:`. The picture step has no zip of its own any more. **Not solved:** the checks can't see swapped names, a wrong type for all shops, or floors that are too high; he offers an extra check for some of that.
 - **What the preparer checks (30 Dec):** `show_person.py <no> <step>` prints the AI's list as tables with links to the sheets or photos. `next_step.py` and `AGENTS.md` tell the assistant to paste it into the chat; the explanation for people is in `CONTRIBUTING.md`, "How to check what the AI made". Tried on the data of 198 and 291, not yet by a real preparer.
+
+## Check the shops before the mapper uploads them (learned on 588, 31 Dec)
+Lay the names beside enlarged signs from the full photos, letter by letter. The checks can't see any of this: small marks (ێ ڕ ئ), a type that the sign's second line contradicts (medical supplies, not a pharmacy), an advertising banner taken for a shop, a name cut short (فەرش و کومباری left out), phone numbers. In 588 all this was found only after the upload.
 
 ## When a preparer hands in a section (done twice on 30 Dec 2026: 588, 468)
 1. `git fetch origin +refs/pull/<n>/head:refs/remotes/pr/<n>`, then `check_road.py origin/tools pr/<n>` from `main`'s `.github/` (the name must end in `/tools`). Read their text and reports; code gets read line by line.
