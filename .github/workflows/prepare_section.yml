@@ -1,10 +1,11 @@
 name: Prepare a section
 # Fetches everything a preparer needs for one section, so nobody but the owner needs a Mapillary token.
 # Starts by itself when a claim gets the label "approved" (only people with rights in this repo can set labels), or by hand with a number.
+# A claim by somebody on the list TRUSTED starts at once, if the section is blue and free (Rawaz, 31 Dec 2026): .github/auto_claim.py decides and sets the label.
 # It runs the tools of the branch "tools" and saves to data/s<number>/ there and to the branch photos-s<number>. Each section has its own queue.
 on:
   issues:
-    types: [labeled]
+    types: [opened, labeled]
   workflow_dispatch:
     inputs:
       section: {description: "Number of the section on the claim map, such as 205", required: true}
@@ -15,8 +16,28 @@ permissions:
 concurrency:
   group: prepare-${{ inputs.section || format('{0}-{1}', github.event.issue.number, github.event.label.name) }}
 jobs:
+  auto:
+    if: github.event_name == 'issues' && github.event.action == 'opened' && startsWith(github.event.issue.title, 'Section ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {contents: read, issues: write}
+    outputs: {ok: "${{ steps.d.outputs.ok }}"}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: d
+        env:            # what people write goes in as text only, never into a command
+          TITLE: ${{ github.event.issue.title }}
+          USER_ID: ${{ github.event.issue.user.id }}
+          TRUSTED: "16880059"      # mhmd-azeez
+        run: python3 .github/auto_claim.py >> "$GITHUB_OUTPUT"
+      - if: steps.d.outputs.ok == 'yes'
+        run: gh issue edit "$ISSUE" -R "$GITHUB_REPOSITORY" --add-label approved
   prepare:
-    if: github.event_name == 'workflow_dispatch' || (github.event.label.name == 'approved' && startsWith(github.event.issue.title, 'Section '))
+    needs: auto
+    if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || (github.event.action == 'labeled' && github.event.label.name == 'approved' && startsWith(github.event.issue.title, 'Section ')) || needs.auto.outputs.ok == 'yes') }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
