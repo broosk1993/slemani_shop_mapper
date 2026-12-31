@@ -11,7 +11,7 @@
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "Small red H plate on the wall of the big building with green glass, a traffic or building sign. MISSED: wooden food stand at the roadside, about 10 m, top word looks like نەورۆز, it may be movable (left_01, 10 m)"
+  "note": "Small red H plate on the wall of the big building with green glass, a traffic or building sign."
  },
  {
   "no": 2,
@@ -29,17 +29,17 @@
  },
  {
   "no": 3,
-  "shop": true,
-  "name": "Basir",
+  "shop": false,
+  "name": "",
   "ku": "",
   "ar": "",
-  "en": "Basir",
-  "tag": "amenity=pharmacy",
-  "floor": "0",
+  "en": "",
+  "tag": "",
+  "floor": "",
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "Pharmacy: board دەرمانخانە / صيدلية, and the green cross shows the word Basir (left_02, 90 m, 2026-07-18). The small red label under the board, probably the full name, can't be read. MISSED: eye clinic in the same building, big sign کلینک وسەنتەری چەشمی بصیر, amenity=clinic, easy to read on left_02; MISSED: optician at the right end of the same front, چاویلکەسازی چەشمی بصیر with a picture of glasses, first word partly hidden, shop=optician"
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person. MISSED: eye clinic in the same building, big sign کلینک وسەنتەری چەشمی بصیر, amenity=clinic, easy to read on left_02; MISSED: optician at the right end of the same front, چاویلکەسازی چەشمی بصیر with a picture of glasses, first word partly hidden, shop=optician"
  },
  {
   "no": 4,
@@ -71,7 +71,7 @@
  },
  {
   "no": 6,
-  "shop": true,
+  "shop": false,
   "name": "",
   "ku": "",
   "ar": "",
@@ -80,8 +80,8 @@
   "floor": "",
   "phone": "",
   "sure": false,
-  "same_as": 3,
-  "note": "Night photo of 2025-09-30. The same pharmacy cross is still there on 2026-10-14, left_02."
+  "same_as": null,
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person."
  },
  {
   "no": 7,
@@ -95,7 +95,7 @@
   "phone": "",
   "sure": true,
   "same_as": null,
-  "note": "Two phone numbers at the left of the sign, too small to be certain of every digit. MISSED: shop to the right, building with a faded blue board on the roof edge, glass front at street level, name not readable (left_03, 150 m)"
+  "note": "Two phone numbers at the left of the sign, too small to be certain of every digit."
  },
  {
   "no": 8,
@@ -225,17 +225,17 @@
  },
  {
   "no": 17,
-  "shop": true,
-  "name": "مۆتێل گراند سمارت",
-  "ku": "مۆتێل گراند سمارت",
+  "shop": false,
+  "name": "",
+  "ku": "",
   "ar": "",
   "en": "",
-  "tag": "tourism=motel",
+  "tag": "",
   "floor": "",
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "The cut-out shows a tall red sign MOTEL on the grey building. The name is from the window of that building at 270 m (left_05, 2026-10-14), white letters, small: the marks on the letters aren't certain. MISSED: laundry at street level in the same building, شتن و ئوتوی هەڵمی ئاراس, shop=laundry (left_05, 270 m)"
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person. MISSED: laundry at street level in the same building, شتن و ئوتوی هەڵمی ئاراس, shop=laundry (left_05, 270 m)"
  },
  {
   "no": 18,
@@ -291,7 +291,7 @@
   "phone": "0770 158 0610; 0750 158 0610",
   "sure": true,
   "same_as": null,
-  "note": "Below the name: بۆ دیکۆراتی چەتر, awnings and canopies, type left open. The first phone number is also on its advert across the road (right_05, 290 m); please check the second one. MISSED: second logo im / IRMAN at the left end of the same front, over the dark entrance, perhaps another company; MISSED: beauty shop to the right, in the tall building, ماڵێک لە جوانی / HOUSEE, WhatsApp number about 0770 156 5226 not certain, shop=beauty to be checked (left_06, 310 m); MISSED: a sign higher on the same building, three curly Latin letters like AOB or HOB, upper floor, not certain"
+  "note": "Below the name: بۆ دیکۆراتی چەتر, awnings and canopies, type left open. The first phone number is also on its advert across the road (right_05, 290 m); please check the second one. MISSED: beauty shop to the right, in the tall building, ماڵێک لە جوانی / HOUSEE, WhatsApp number about 0770 156 5226 not certain, shop=beauty to be checked (left_06, 310 m)"
  },
  {
   "no": 22,
@@ -351,7 +351,7 @@
  },
  {
   "no": 26,
-  "shop": true,
+  "shop": false,
   "name": "",
   "ku": "",
   "ar": "",
@@ -360,8 +360,8 @@
   "floor": "",
   "phone": "",
   "sure": false,
-  "same_as": 28,
-  "note": ""
+  "same_as": null,
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person."
  },
  {
   "no": 27,
@@ -379,17 +379,17 @@
  },
  {
   "no": 28,
-  "shop": true,
-  "name": "یا شیخ",
-  "ku": "یا شیخ",
+  "shop": false,
+  "name": "",
+  "ku": "",
   "ar": "",
   "en": "",
-  "tag": "amenity=cafe",
-  "floor": "0",
+  "tag": "",
+  "floor": "",
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "Green ornamental letters, read as یا شیخ: the last letter is a bowl with one dot, and there may be a small mark on the ی (یا شێخ). Water pipe on the sign. Phone starts 0770 52, the rest isn't certain. On the far side of the crossing, so it may belong to the next section. MISSED: billiards, green board with an 8 ball and بلیاردی, the rest of the name not readable, beside or above the cafe; MISSED: dentist on the upper floor of the same building, words ددان and دکتۆر ... readable, name not readable, amenity=dentist (left_07, 390 m)"
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person."
  },
  {
   "no": 29,
@@ -449,31 +449,31 @@
  },
  {
   "no": 33,
-  "shop": true,
-  "name": "دیوەخانی شام",
-  "ku": "دیوەخانی شام",
+  "shop": false,
+  "name": "",
+  "ku": "",
   "ar": "",
   "en": "",
   "tag": "",
-  "floor": "0",
+  "floor": "",
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "White board with a red and orange drawing between the pizza place and WALAA KIDS. Thin letters: read as دیوەخانی شام, both words uncertain (right_02, 90 m, 2026-07-18). The type isn't clear either."
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person."
  },
  {
   "no": 34,
-  "shop": true,
-  "name": "پیتزای ڕێ بون",
-  "ku": "پیتزای ڕێ بون",
+  "shop": false,
+  "name": "",
+  "ku": "",
   "ar": "",
   "en": "",
-  "tag": "amenity=restaurant",
-  "floor": "0",
+  "tag": "",
+  "floor": "",
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "All letters can be seen, but the space in the yellow word is uncertain: ڕێ بون or ڕێبون. The logo on the door looks like RE BWN. MISSED: green shop to the left, AUB, herbs and honey on the sign, type not clear (right_02, 110 m, 2026-11-03); MISSED: next shop to the left, nuts and drinks, red پاپا with a small word before it like چەرەساتی, not certain; MISSED: one or two open shops with car goods left of it, under the trees, names not readable (right_02, 110 m)"
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person. MISSED: green shop to the left, AUB, herbs and honey on the sign, type not clear (right_02, 110 m, 2026-11-03)"
  },
  {
   "no": 35,
@@ -543,7 +543,7 @@
   "phone": "0772 345 3737",
   "sure": true,
   "same_as": null,
-  "note": "Pizza and shawarma. MISSED: clothes shop on the floor above, هەڤی ستۆر / HAVI STORE, phone 0771 993 7147, shop=clothes, floor 1 (right_03, 150 m); MISSED: clothes shop to the left with red steps and dolls in the window, no name seen (right_03, 170 m)"
+  "note": "Pizza and shawarma. MISSED: clothes shop on the floor above, هەڤی ستۆر / HAVI STORE, phone 0771 993 7147, shop=clothes, floor 1 (right_03, 150 m)"
  },
  {
   "no": 40,
@@ -631,17 +631,17 @@
  },
  {
   "no": 46,
-  "shop": true,
+  "shop": false,
   "name": "",
   "ku": "",
   "ar": "",
   "en": "",
-  "tag": "craft=hvac",
-  "floor": "0",
-  "phone": "0770 145 4529; 0772 510 7879",
+  "tag": "",
+  "floor": "",
+  "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "White board, faded yellow letters; the last word looks like ناسا or تاسا, the words before it like دەکتی ...ی. Big old line above it speaks of making and fitting air ducts. An older faded board above, کارا ئۆتۆ ..., seems out of use. MISSED: exhaust repair to the left, صالنصاچی دێڤین, phone 0770 158 0726, shop=car_repair (right_06, 330 m, easy to read)"
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person. MISSED: exhaust repair to the left, صالنصاچی دێڤین, phone 0770 158 0726, shop=car_repair (right_06, 330 m, easy to read)"
  },
  {
   "no": 47,
@@ -697,21 +697,21 @@
   "phone": "0770 210 7065; 0770 150 9002",
   "sure": true,
   "same_as": null,
-  "note": "Roof insulation. MISSED: shop to the left in the beige stone building, dark glass front with a net over it, no name seen (right_07, 370 m)"
+  "note": "Roof insulation."
  },
  {
   "no": 51,
-  "shop": true,
-  "name": "بەرگدرووی تەلار",
-  "ku": "بەرگدرووی تەلار",
+  "shop": false,
+  "name": "",
+  "ku": "",
   "ar": "",
   "en": "",
-  "tag": "shop=tailor",
-  "floor": "0",
+  "tag": "",
+  "floor": "",
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "بەرگدرووی is clear. The second word is only a pale outline, read as تەلار; the same word is in the window (right_07, 370 and 390 m). MISSED: roof insulation to the right, old board with ئیزوگامی, phone on the glass 0770 159 7173, no other name readable, craft=roofer (right_07, 370 m)"
+  "note": "Left out for now: not certain from the photos, Brusk will visit it in person."
  },
  {
   "no": 52,
@@ -739,7 +739,7 @@
   "phone": "0770 137 7464",
   "sure": true,
   "same_as": null,
-  "note": "Car keys. MISSED: two white boards above the low building to the left, letters faded away, probably no shop any more (right_07, 390 m)"
+  "note": "Car keys."
  },
  {
   "no": 54,
