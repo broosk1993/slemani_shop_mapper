@@ -6,6 +6,36 @@
    "since": "2026-12-30T14:21:00Z",
    "text": "School: is the name right?",
    "more": "OSM: خوێندنگەی یامادەیی بازرگانی ئێوارانی سلێمانی تێکەڵ. The sign says ئامادەیی بازرگانی (جمال بابان) (ئێواران)ی کوڕان. A second, smaller board can't be read."
+  },
+  {
+   "way": 1598942208,
+   "since": "2026-12-31T12:13:06Z",
+   "text": "R2: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598942212,
+   "since": "2026-12-31T12:13:06Z",
+   "text": "R6: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598942215,
+   "since": "2026-12-31T12:13:06Z",
+   "text": "L8: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598942218,
+   "since": "2026-12-31T12:13:06Z",
+   "text": "R12: floor count missing",
+   "more": "Add building:levels when you can see it."
+  },
+  {
+   "way": 1598942219,
+   "since": "2026-12-31T12:13:06Z",
+   "text": "R14: floor count missing",
+   "more": "Add building:levels when you can see it."
   }
  ]
 }
