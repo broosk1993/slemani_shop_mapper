@@ -2,28 +2,28 @@
  "title": "Ring Road at Shar Hospital",
  "first": [
   {
-   "node": 14536309487,
-   "since": "2026-12-31T05:00:00Z",
-   "text": "برنجی مەحمود: check the phone number",
-   "more": "Uploaded as 0771 990 8575. In the photos it looks like 0771 890 8575, but it's small and blurred. Zoom in on photo 2291525991654939."
+   "node": 8452239817,
+   "since": "2026-12-31T05:26:00Z",
+   "text": "Delete AvanTaj Carpet",
+   "more": "No sign for it on the 15 October photos of Shekhan Mall."
   },
   {
-   "node": 5132232728,
-   "since": "2026-12-31T05:00:00Z",
-   "text": "Suli Smile Center: floor missing",
-   "more": "It has no level tag. The preparation had level 3; check it on the photo."
+   "node": 4607723989,
+   "since": "2026-12-31T05:26:00Z",
+   "text": "دكتور جعفر: delete if it is gone",
+   "more": "Entry from 2017. No sign seen on the street picture, but a car hides part of the ground floor."
   },
   {
-   "node": 14536309484,
-   "since": "2026-12-31T05:00:00Z",
-   "text": "LAVENDER center: floor missing",
-   "more": "It has no level tag. The preparation had level 5; check it on the photo."
+   "node": 14536309499,
+   "since": "2026-12-31T05:26:00Z",
+   "text": "SHEKHAN MALL is in OSM twice",
+   "more": "Put shop=mall and the address on the building outline, then delete the point."
   },
   {
-   "node": 6354195288,
-   "since": "2026-12-31T05:00:00Z",
-   "text": "Planet GYM is in OSM twice",
-   "more": "The other point is Planet Gym Slemany, about 56 m away. Keep the one that is in the right place."
+   "href": "https://www.openstreetmap.org/edit#map=19/35.58035/45.44090&id=n5132270121,n6354195288,n9018155817,w911574761",
+   "since": "2026-12-31T05:26:00Z",
+   "text": "Add the address to 4 entries",
+   "more": "addr:street=شەقامی بازنەیی مەلیک مەحمود, addr:street:en=Malik Mahmud Ring Road, addr:city=سلێمانی, addr:postcode=46001. On Planet GYM also add name=Planet Gym Slemany."
   }
  ]
 }
