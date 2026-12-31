@@ -28,6 +28,16 @@ Jamal Erfan Street (39) in OpenStreetMap on 27 December 2026: its buildings on b
 
 <sub>Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), data under the ODbL.</sub>
 
+## The second section is done too
+
+![The claim map on 31 December 2026: section 198 of Malik Mahmud Ring Road, marked as done. The map beneath shows its buildings side by side, with symbols and names for its shops, motels and workshops.](docs/section-198-on-osm.jpg)
+
+Section 198 of Malik Mahmud Ring Road, at Galawezh, on 31 December 2026: 37 buildings and 68 shops and other places, on both sides of the road. OpenStreetMap's own map now shows them. [See it on the live map](https://www.openstreetmap.org/#map=18/35.57930/45.39850), [open its page](https://rawazrauf.github.io/slemani_shop_mapper/section.html?s=s198), or [download the data and photos](https://github.com/rawazrauf/slemani_shop_mapper/releases/tag/section-198).
+
+Sections 291 and 588 followed. [See the progress of every section](CONTRIBUTING.md#progress).
+
+<sub>Map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), data under the ODbL.</sub>
+
 ## How it works
 
 One long street picture per side of a road, made from a side-facing drive and pinned to the map with the side streets. COLMAP solves where each photo was taken, the photos are projected onto the building fronts, and max-flow seams (after Agarwala et al. 2006, "Photographing long scenes with multi-viewpoint panoramas") and OpenCV's multi-band blending join them, keeping signs whole. Every shop is labelled on it. Check a block, fix what is wrong, tick it, and upload the ticked shops to OpenStreetMap in one changeset under your own account.
