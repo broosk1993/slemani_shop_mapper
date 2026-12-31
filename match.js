@@ -5,9 +5,9 @@ const MATCH = (() => {
   const digits = (x) => x.replace(/[٠-٩]/g, (c) => c.charCodeAt(0) - 0x660).replace(/[۰-۹]/g, (c) => c.charCodeAt(0) - 0x6f0);
   const swap = (x, m) => x.replace(/./gu, (c) => m[c] || c);
   // The same word typed on an Arabic or a Kurdish keyboard. Marks go only from Latin letters, or ئ would become ی
-  const norm = (x) => digits(swap(String(x || "").toLowerCase().replace(/ه[\u200c\u0654]/g, "ە").normalize("NFKD").replace(/[\u0300-\u036f\u0640]/g, "").normalize("NFKC"), { "ي": "ی", "ى": "ی", "ك": "ک", "ة": "ە", "ۀ": "ە" })).replace(/[^\p{L}\p{N}]+/gu, "");
+  const norm = (x) => digits(swap(String(x || "").toLowerCase().replace(/[هھ][\u200c\u0654]/g, "ە").normalize("NFKD").replace(/[\u0300-\u036f\u0640]/g, "").normalize("NFKC"), { "ي": "ی", "ى": "ی", "ك": "ک", "ة": "ە", "ۀ": "ە", "ھ": "ه" })).replace(/[^\p{L}\p{N}]+/gu, "");
   // An Arabic keyboard has no ێ ۆ ڕ ڵ ە. Good enough to ask the mapper, never to decide
-  const loose = (x) => swap(norm(x), { "ێ": "ی", "ۆ": "و", "ڕ": "ر", "ڵ": "ل", "ە": "ه" });
+  const loose = (x) => swap(norm(x), { "ێ": "ی", "ۆ": "و", "ڕ": "ر", "ڵ": "ل", "ە": "ه", "أ": "ا", "إ": "ا", "آ": "ا" });
   const names = (t, f = norm) => NAMES.map((k) => f(t[k])).filter(Boolean);
   const same = (a, b) => names(a).some((x) => names(b).includes(x));
   const alike = (a, b, f = norm) => names(a, f).some((x) => names(b, f).some((y) => x === y || (Math.min(x.length, y.length) >= 4 && (x.includes(y) || y.includes(x)))));
