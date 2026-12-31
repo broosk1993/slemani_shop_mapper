@@ -11,7 +11,7 @@
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "Small red H plate on the wall of the big building with green glass, a traffic or building sign."
+  "note": "Small red H plate on the wall of the big building with green glass, a traffic or building sign. MISSED: wooden food stand at the roadside, about 10 m, top word looks like نەورۆز, it may be movable (left_01, 10 m)"
  },
  {
   "no": 2,
@@ -380,8 +380,8 @@
  {
   "no": 28,
   "shop": true,
-  "name": "یاشین",
-  "ku": "یاشین",
+  "name": "یا شیخ",
+  "ku": "یا شیخ",
   "ar": "",
   "en": "",
   "tag": "amenity=cafe",
@@ -389,7 +389,7 @@
   "phone": "",
   "sure": false,
   "same_as": null,
-  "note": "Green ornamental letters, read as یاشین, dots not certain. Water pipe on the sign. Phone starts 0770 52, the rest isn't certain. On the far side of the crossing, so it may belong to the next section. MISSED: dentist on the upper floor of the same building, words ددان and دکتۆر ... readable, name not readable, amenity=dentist (left_07, 390 m)"
+  "note": "Green ornamental letters, read as یا شیخ: the last letter is a bowl with one dot, and there may be a small mark on the ی (یا شێخ). Water pipe on the sign. Phone starts 0770 52, the rest isn't certain. On the far side of the crossing, so it may belong to the next section. MISSED: billiards, green board with an 8 ball and بلیاردی, the rest of the name not readable, beside or above the cafe; MISSED: dentist on the upper floor of the same building, words ددان and دکتۆر ... readable, name not readable, amenity=dentist (left_07, 390 m)"
  },
  {
   "no": 29,
@@ -501,7 +501,7 @@
   "phone": "",
   "sure": true,
   "same_as": null,
-  "note": "The small line speaks of equipment for medical and laboratory use. Phone numbers not readable. The shutter below is closed on the photos. MISSED: women's hairdresser or beauty shop to the right, red board, ژولیا or ژۆلیا with a small word above it, shop=hairdresser to be checked (right_02, 110 m and right_03, 130 m)"
+  "note": "The small line speaks of equipment for medical and laboratory use. Phone numbers not readable. The shutter below is closed on the photos. MISSED: hairdresser to the right, red board, ژولیا with a small word above it like ئارایشتگای, shop=hairdresser to be checked (right_02, 110 m and right_03, 130 m)"
  },
  {
   "no": 37,
@@ -571,7 +571,7 @@
   "phone": "",
   "sure": true,
   "same_as": null,
-  "note": "A round sign on a pole says زیزی, with a small word below it that can't be read."
+  "note": "A round sign on a pole says زیزی, with a small word below it that looks like هۆم."
  },
  {
   "no": 42,
@@ -613,7 +613,7 @@
   "phone": "",
   "sure": true,
   "same_as": null,
-  "note": "Stands at the corner of the side street. Goods on the sign aren't clear, type left open. Phone 0770 192 223 and a last digit that could be 5 or 6, so it is left out."
+  "note": "Stands at the corner of the side street. Goods on the sign aren't clear, type left open. Phone 0770 192 223 and a last digit that is probably 6 but could be 5, so it is left out."
  },
  {
   "no": 45,
