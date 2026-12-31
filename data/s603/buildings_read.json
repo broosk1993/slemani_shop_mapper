@@ -1,0 +1,1263 @@
+[
+ {
+  "side": "left",
+  "order": 1,
+  "what": "gap",
+  "from_m": 0,
+  "to_m": 16,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_01"
+  ],
+  "sure": true,
+  "note": "Side street (at 7 m in OSM), then the fence of a garden with trees; small wooden food kiosk on the pavement"
+ },
+ {
+  "side": "left",
+  "order": 2,
+  "what": "building",
+  "from_m": 16,
+  "to_m": 50,
+  "name": "",
+  "kind": "commercial",
+  "floors": 15,
+  "floors_sure": false,
+  "colour": "#4f9484",
+  "osm_way": 1094238475,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_01",
+   "left_02"
+  ],
+  "sure": true,
+  "note": "Round tower of green glass with a wide low part of 3 floors in front. It is the hospital tower in OSM, which says 15 floors; by counting on the photos it is about 14 or 15"
+ },
+ {
+  "side": "left",
+  "order": 3,
+  "what": "gap",
+  "from_m": 50,
+  "to_m": 91,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_01",
+   "left_02"
+  ],
+  "sure": true,
+  "note": "Car park, open to the road; low houses and a blue fence behind it"
+ },
+ {
+  "side": "left",
+  "order": 4,
+  "what": "building",
+  "from_m": 91,
+  "to_m": 112,
+  "name": "",
+  "kind": "commercial",
+  "floors": 6,
+  "floors_sure": true,
+  "colour": "#5a626a",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "کلینک وسەنتەری چەشمی بصیر",
+    "tag": "amenity=clinic",
+    "floor": "0",
+    "sure": true
+   },
+   {
+    "name": "چاویلکەسازی چەشمی بصیر",
+    "tag": "shop=optician",
+    "floor": "0",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "left_02",
+   "left_03"
+  ],
+  "sure": true,
+  "note": "Tall dark grey building, light metal side walls, spiral stair on the front. OSM has a building 912531366 (a cafe, 2021) at 100 to 115 m: probably this plot, but it is only 15 m wide and the cafe isn't on the photos, so it is not linked here; please compare on the satellite picture. A further sign on this front is left for a visit (sign 3)"
+ },
+ {
+  "side": "left",
+  "order": 5,
+  "what": "building",
+  "from_m": 112,
+  "to_m": 128,
+  "name": "",
+  "kind": "house",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#c9b98c",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_02",
+   "left_03"
+  ],
+  "sure": true,
+  "note": "Beige house behind a wall, with a garage at the right end; a small room on the roof. A tree hides the middle, taken as one house"
+ },
+ {
+  "side": "left",
+  "order": 6,
+  "what": "building",
+  "from_m": 128,
+  "to_m": 142,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#cfc9bd",
+  "osm_way": null,
+  "shops": [
+   7
+  ],
+  "extra": [],
+  "photos": [
+   "left_02",
+   "left_03"
+  ],
+  "sure": true,
+  "note": "Sweets shop on the ground floor, solar panels on the roof"
+ },
+ {
+  "side": "left",
+  "order": 7,
+  "what": "building",
+  "from_m": 142,
+  "to_m": 150,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#b98a5c",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_03"
+  ],
+  "sure": true,
+  "note": "Two rows of shop windows with an orange band. The faded board on the roof isn't readable"
+ },
+ {
+  "side": "left",
+  "order": 8,
+  "what": "building",
+  "from_m": 150,
+  "to_m": 159,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#b39a78",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "ئەحمەد سپۆرت",
+    "tag": "shop=sports",
+    "floor": "0",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "left_03"
+  ],
+  "sure": true,
+  "note": "Brown stone with a round stair tower at the left; the big board hides part of the upper floor"
+ },
+ {
+  "side": "left",
+  "order": 9,
+  "what": "building",
+  "from_m": 159,
+  "to_m": 175,
+  "name": "",
+  "kind": "apartments",
+  "floors": 4,
+  "floors_sure": true,
+  "colour": "#606b73",
+  "osm_way": null,
+  "shops": [
+   11
+  ],
+  "extra": [
+   {
+    "name": "پێشانگای عەسکەری",
+    "tag": "shop=clothes",
+    "floor": "0",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "left_03",
+   "left_04"
+  ],
+  "sure": true,
+  "note": "Dark grey building with balconies, shops at street level. Big advert on the right side wall"
+ },
+ {
+  "side": "left",
+  "order": 10,
+  "what": "building",
+  "from_m": 175,
+  "to_m": 190,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#8c9192",
+  "osm_way": null,
+  "shops": [
+   13,
+   14
+  ],
+  "extra": [],
+  "photos": [
+   "left_03",
+   "left_04"
+  ],
+  "sure": true,
+  "note": "One long low grey front with two shops, at the corner of the side street"
+ },
+ {
+  "side": "left",
+  "order": 11,
+  "what": "gap",
+  "from_m": 190,
+  "to_m": 251,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_04",
+   "left_05"
+  ],
+  "sure": true,
+  "note": "Side street (at 204 m in OSM), then a large gravel car park; walls of houses behind it"
+ },
+ {
+  "side": "left",
+  "order": 12,
+  "what": "building",
+  "from_m": 251,
+  "to_m": 258,
+  "name": "",
+  "kind": "commercial",
+  "floors": 3,
+  "floors_sure": true,
+  "colour": "#d8d5c8",
+  "osm_way": null,
+  "shops": [
+   16
+  ],
+  "extra": [],
+  "photos": [
+   "left_05"
+  ],
+  "sure": true,
+  "note": "White front with a gable; big advert on the left side wall"
+ },
+ {
+  "side": "left",
+  "order": 13,
+  "what": "building",
+  "from_m": 258,
+  "to_m": 265,
+  "name": "",
+  "kind": "commercial",
+  "floors": 3,
+  "floors_sure": true,
+  "colour": "#a9adad",
+  "osm_way": null,
+  "shops": [
+   19
+  ],
+  "extra": [],
+  "photos": [
+   "left_05"
+  ],
+  "sure": true,
+  "note": "Glass front between the gabled building and the tall one"
+ },
+ {
+  "side": "left",
+  "order": 14,
+  "what": "building",
+  "from_m": 265,
+  "to_m": 277,
+  "name": "",
+  "kind": "commercial",
+  "floors": 7,
+  "floors_sure": false,
+  "colour": "#3d464d",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "شتن و ئوتوی هەڵمی ئاراس",
+    "tag": "shop=laundry",
+    "floor": "0",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "left_04",
+   "left_05"
+  ],
+  "sure": true,
+  "note": "Tall dark building with balconies and a billboard on the roof; 7 or 8 floors. MOTEL is written on the front: that is sign 17, left for a visit, so name and kind stay open"
+ },
+ {
+  "side": "left",
+  "order": 15,
+  "what": "building",
+  "from_m": 277,
+  "to_m": 285,
+  "name": "",
+  "kind": "house",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#c4b28a",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_05"
+  ],
+  "sure": false,
+  "note": "Low beige building with a white door and a brown arched gate. May belong to the house beside it"
+ },
+ {
+  "side": "left",
+  "order": 16,
+  "what": "building",
+  "from_m": 285,
+  "to_m": 293,
+  "name": "",
+  "kind": "house",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#a5745f",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_05"
+  ],
+  "sure": false,
+  "note": "House set back behind a white gate, steps and a reddish wall"
+ },
+ {
+  "side": "left",
+  "order": 17,
+  "what": "building",
+  "from_m": 293,
+  "to_m": 304,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#6b6258",
+  "osm_way": null,
+  "shops": [
+   21
+  ],
+  "extra": [],
+  "photos": [
+   "left_05",
+   "left_06"
+  ],
+  "sure": true,
+  "note": "Low front with a brown patterned band. At its left end also a small board IRMAN over a gate, not certain if it is a shop of its own"
+ },
+ {
+  "side": "left",
+  "order": 18,
+  "what": "building",
+  "from_m": 304,
+  "to_m": 312,
+  "name": "",
+  "kind": "commercial",
+  "floors": 4,
+  "floors_sure": true,
+  "colour": "#b5b5ac",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "ماڵێک لە جوانی",
+    "tag": "shop=beauty",
+    "floor": "",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "left_05",
+   "left_06"
+  ],
+  "sure": true,
+  "note": "Narrow stone front, tall ground floor and three floors above. A driveway to the left of it"
+ },
+ {
+  "side": "left",
+  "order": 19,
+  "what": "building",
+  "from_m": 312,
+  "to_m": 320,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#1b2027",
+  "osm_way": null,
+  "shops": [
+   23
+  ],
+  "extra": [],
+  "photos": [
+   "left_06"
+  ],
+  "sure": true,
+  "note": "Low black cafe"
+ },
+ {
+  "side": "left",
+  "order": 20,
+  "what": "gap",
+  "from_m": 320,
+  "to_m": 326,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_06"
+  ],
+  "sure": true,
+  "note": "Empty plot behind a low wall, cars in front"
+ },
+ {
+  "side": "left",
+  "order": 21,
+  "what": "building",
+  "from_m": 326,
+  "to_m": 335,
+  "name": "",
+  "kind": "yes",
+  "floors": 5,
+  "floors_sure": false,
+  "colour": "#b9ab84",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_06"
+  ],
+  "sure": false,
+  "note": "Stands further back, behind the wall and the parked cars: bare beige side wall, solar panels on the roof. Its front isn't visible, so it may belong to the street behind"
+ },
+ {
+  "side": "left",
+  "order": 22,
+  "what": "gap",
+  "from_m": 335,
+  "to_m": 342,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_06"
+  ],
+  "sure": true,
+  "note": "Empty plot with parked cars and a tree"
+ },
+ {
+  "side": "left",
+  "order": 23,
+  "what": "building",
+  "from_m": 342,
+  "to_m": 362,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#252a31",
+  "osm_way": null,
+  "shops": [
+   25
+  ],
+  "extra": [],
+  "photos": [
+   "left_06",
+   "left_07"
+  ],
+  "sure": true,
+  "note": "Black showroom, a billboard over the whole width hides the upper floor"
+ },
+ {
+  "side": "left",
+  "order": 24,
+  "what": "gap",
+  "from_m": 362,
+  "to_m": 418,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "left_07"
+  ],
+  "sure": true,
+  "note": "Empty plot with parked cars, then the big crossing (streets at 406 to 415 m in OSM). A sign near 372 m is left for a visit (sign 26)"
+ },
+ {
+  "side": "left",
+  "order": 25,
+  "what": "building",
+  "from_m": 418,
+  "to_m": 440,
+  "name": "",
+  "kind": "commercial",
+  "floors": 3,
+  "floors_sure": true,
+  "colour": "#b9b6a4",
+  "osm_way": null,
+  "shops": [
+   27
+  ],
+  "extra": [],
+  "photos": [
+   "left_07"
+  ],
+  "sure": false,
+  "note": "Stands beyond the crossing and faces the crossing street; listed because sign 27 is on it. The metres are only a guess. It may belong to the next section, the block goes on"
+ },
+ {
+  "side": "right",
+  "order": 1,
+  "what": "gap",
+  "from_m": 0,
+  "to_m": 5,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_01"
+  ],
+  "sure": true,
+  "note": "Side street (at 0 m in OSM) and trees behind a fence"
+ },
+ {
+  "side": "right",
+  "order": 2,
+  "what": "building",
+  "from_m": 5,
+  "to_m": 19,
+  "name": "",
+  "kind": "commercial",
+  "floors": 4,
+  "floors_sure": true,
+  "colour": "#6fae9f",
+  "osm_way": null,
+  "shops": [
+   30
+  ],
+  "extra": [],
+  "photos": [
+   "right_01"
+  ],
+  "sure": true,
+  "note": "Green glass building, set back from the road, pharmacy at street level"
+ },
+ {
+  "side": "right",
+  "order": 3,
+  "what": "gap",
+  "from_m": 19,
+  "to_m": 76,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_01",
+   "right_02"
+  ],
+  "sure": true,
+  "note": "Side street (at 24 m in OSM), then a walled car park (30 to 70 m in OSM), then another side street (at 72 to 74 m)"
+ },
+ {
+  "side": "right",
+  "order": 4,
+  "what": "building",
+  "from_m": 76,
+  "to_m": 83,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#d79bbd",
+  "osm_way": null,
+  "shops": [
+   31
+  ],
+  "extra": [],
+  "photos": [
+   "right_01",
+   "right_02"
+  ],
+  "sure": true,
+  "note": "Low pink shop at the corner of the side street, in front of the white house"
+ },
+ {
+  "side": "right",
+  "order": 5,
+  "what": "building",
+  "from_m": 83,
+  "to_m": 87,
+  "name": "",
+  "kind": "house",
+  "floors": 3,
+  "floors_sure": true,
+  "colour": "#dedccb",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_01",
+   "right_02"
+  ],
+  "sure": true,
+  "note": "White house with stepped balconies, behind the pink shop; its gate is beside the shop. On the ground it reaches back along the side street, from about 76 m"
+ },
+ {
+  "side": "right",
+  "order": 6,
+  "what": "building",
+  "from_m": 87,
+  "to_m": 90,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#cfcac0",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_02"
+  ],
+  "sure": false,
+  "note": "Very narrow light front between the gate and the dark restaurant. Its board is left for a visit (sign 33)"
+ },
+ {
+  "side": "right",
+  "order": 7,
+  "what": "building",
+  "from_m": 90,
+  "to_m": 98,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#3f3f3c",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_02"
+  ],
+  "sure": true,
+  "note": "Dark front with a yellow canopy, a smaller upper floor set back. Its sign is left for a visit (sign 34)"
+ },
+ {
+  "side": "right",
+  "order": 8,
+  "what": "building",
+  "from_m": 98,
+  "to_m": 104,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#2d6b3c",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "AUB",
+    "tag": "",
+    "floor": "0",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "right_02",
+   "right_03"
+  ],
+  "sure": true,
+  "note": "Green shop, an unfinished upper floor above it, partly hidden by trees"
+ },
+ {
+  "side": "right",
+  "order": 9,
+  "what": "building",
+  "from_m": 104,
+  "to_m": 115,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#a59f90",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_02",
+   "right_03"
+  ],
+  "sure": false,
+  "note": "Row of small low shops behind trees, a house further back. The boards aren't clearly readable"
+ },
+ {
+  "side": "right",
+  "order": 10,
+  "what": "building",
+  "from_m": 115,
+  "to_m": 119,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#d3cdb9",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "ژولیا",
+    "tag": "shop=hairdresser",
+    "floor": "0",
+    "sure": false
+   }
+  ],
+  "photos": [
+   "right_02",
+   "right_03"
+  ],
+  "sure": true,
+  "note": "Beige house with two windows upstairs, red board below"
+ },
+ {
+  "side": "right",
+  "order": 11,
+  "what": "building",
+  "from_m": 119,
+  "to_m": 128,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#dcdad3",
+  "osm_way": null,
+  "shops": [
+   36
+  ],
+  "extra": [],
+  "photos": [
+   "right_02",
+   "right_03"
+  ],
+  "sure": true,
+  "note": "A big white board covers the upper part, shutter and glass below"
+ },
+ {
+  "side": "right",
+  "order": 12,
+  "what": "building",
+  "from_m": 128,
+  "to_m": 145,
+  "name": "",
+  "kind": "commercial",
+  "floors": 6,
+  "floors_sure": true,
+  "colour": "#b9c4c8",
+  "osm_way": null,
+  "shops": [
+   37
+  ],
+  "extra": [],
+  "photos": [
+   "right_02",
+   "right_03"
+  ],
+  "sure": true,
+  "note": "Tall light front with orange window frames, two glass floors at the bottom"
+ },
+ {
+  "side": "right",
+  "order": 13,
+  "what": "building",
+  "from_m": 145,
+  "to_m": 152,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#2c3134",
+  "osm_way": null,
+  "shops": [
+   39
+  ],
+  "extra": [
+   {
+    "name": "هەڤی ستۆر",
+    "tag": "shop=clothes",
+    "floor": "1",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "right_03"
+  ],
+  "sure": true,
+  "note": "Low dark building with two shops, one above the other"
+ },
+ {
+  "side": "right",
+  "order": 14,
+  "what": "building",
+  "from_m": 152,
+  "to_m": 158,
+  "name": "",
+  "kind": "commercial",
+  "floors": 4,
+  "floors_sure": false,
+  "colour": "#79a098",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_03"
+  ],
+  "sure": true,
+  "note": "White panels and green glass, a black glass shop with red steps at the bottom, clothes in the window, no name readable"
+ },
+ {
+  "side": "right",
+  "order": 15,
+  "what": "building",
+  "from_m": 158,
+  "to_m": 171,
+  "name": "",
+  "kind": "retail",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#dcd8c4",
+  "osm_way": null,
+  "shops": [
+   41
+  ],
+  "extra": [],
+  "photos": [
+   "right_03",
+   "right_04"
+  ],
+  "sure": true,
+  "note": "Wide shop, the upper part is a closed front without windows. The mosque in OSM (777709256, at 161 to 187 m) stands at least 30 m from the road line, behind this row, and isn't this building"
+ },
+ {
+  "side": "right",
+  "order": 16,
+  "what": "building",
+  "from_m": 171,
+  "to_m": 189,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#cfc6b0",
+  "osm_way": null,
+  "shops": [
+   42,
+   43
+  ],
+  "extra": [],
+  "photos": [
+   "right_03",
+   "right_04"
+  ],
+  "sure": true,
+  "note": "One long beige front with two shops, an upper floor at both ends, at the corner of the side street"
+ },
+ {
+  "side": "right",
+  "order": 17,
+  "what": "gap",
+  "from_m": 189,
+  "to_m": 201,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_04"
+  ],
+  "sure": true,
+  "note": "Side street (at 194 m in OSM)"
+ },
+ {
+  "side": "right",
+  "order": 18,
+  "what": "building",
+  "from_m": 201,
+  "to_m": 214,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#d9cf9a",
+  "osm_way": null,
+  "shops": [
+   44
+  ],
+  "extra": [],
+  "photos": [
+   "right_04"
+  ],
+  "sure": true,
+  "note": "Yellow and red corner building, set back behind the wall and the small street that runs parallel; its shop faces the side street"
+ },
+ {
+  "side": "right",
+  "order": 19,
+  "what": "gap",
+  "from_m": 214,
+  "to_m": 294,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_04",
+   "right_05"
+  ],
+  "sure": true,
+  "note": "High stone wall with trees and adverts; a small street runs above it, the houses behind belong to that street"
+ },
+ {
+  "side": "right",
+  "order": 20,
+  "what": "building",
+  "from_m": 294,
+  "to_m": 300,
+  "name": "",
+  "kind": "yes",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#77766c",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_05",
+   "right_06"
+  ],
+  "sure": false,
+  "note": "Plain grey plastered wall with a roof edge, beside steps; could also be only the side of a house further back"
+ },
+ {
+  "side": "right",
+  "order": 21,
+  "what": "building",
+  "from_m": 300,
+  "to_m": 316,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#d5cdbb",
+  "osm_way": null,
+  "shops": [
+   45
+  ],
+  "extra": [],
+  "photos": [
+   "right_06"
+  ],
+  "sure": true,
+  "note": "Car workshop below, windows and two big faded boards above. The other board on this front is left for a visit (sign 46)"
+ },
+ {
+  "side": "right",
+  "order": 22,
+  "what": "building",
+  "from_m": 316,
+  "to_m": 328,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#cdbd98",
+  "osm_way": null,
+  "shops": [],
+  "extra": [
+   {
+    "name": "صالنصاچی دێڤین",
+    "tag": "shop=car_repair",
+    "floor": "0",
+    "sure": true
+   }
+  ],
+  "photos": [
+   "right_06"
+  ],
+  "sure": true,
+  "note": "Beige house with gates at the right, workshop at the left end"
+ },
+ {
+  "side": "right",
+  "order": 23,
+  "what": "building",
+  "from_m": 328,
+  "to_m": 338,
+  "name": "",
+  "kind": "house",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#d8d1bd",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_06"
+  ],
+  "sure": false,
+  "note": "Low cream front with a door; an upper floor stands further back, perhaps 2 floors"
+ },
+ {
+  "side": "right",
+  "order": 24,
+  "what": "building",
+  "from_m": 338,
+  "to_m": 342,
+  "name": "",
+  "kind": "house",
+  "floors": 2,
+  "floors_sure": false,
+  "colour": "#d9d8cf",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_06"
+  ],
+  "sure": false,
+  "note": "Small white house with a metal door, partly hidden by a tree"
+ },
+ {
+  "side": "right",
+  "order": 25,
+  "what": "building",
+  "from_m": 342,
+  "to_m": 358,
+  "name": "",
+  "kind": "roof",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#d9a92e",
+  "osm_way": null,
+  "shops": [
+   48
+  ],
+  "extra": [],
+  "photos": [
+   "right_06",
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Workshop yard with a canopy, a yellow board over the whole width"
+ },
+ {
+  "side": "right",
+  "order": 26,
+  "what": "building",
+  "from_m": 358,
+  "to_m": 369,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#c3b28f",
+  "osm_way": null,
+  "shops": [
+   50
+  ],
+  "extra": [],
+  "photos": [
+   "right_06",
+   "right_07"
+  ],
+  "sure": true,
+  "note": "House with a dark red roof edge, yellow board on the front. An older board of the same business hangs on the low shops at about 380 m"
+ },
+ {
+  "side": "right",
+  "order": 27,
+  "what": "building",
+  "from_m": 369,
+  "to_m": 380,
+  "name": "",
+  "kind": "commercial",
+  "floors": 2,
+  "floors_sure": true,
+  "colour": "#c9b88f",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Yellowish stone front, glass shop below without a readable name"
+ },
+ {
+  "side": "right",
+  "order": 28,
+  "what": "building",
+  "from_m": 380,
+  "to_m": 390,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#d6d3cb",
+  "osm_way": null,
+  "shops": [
+   53
+  ],
+  "extra": [],
+  "photos": [
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Row of small low shops. Another sign here is left for a visit (sign 51)"
+ },
+ {
+  "side": "right",
+  "order": 29,
+  "what": "building",
+  "from_m": 390,
+  "to_m": 400,
+  "name": "",
+  "kind": "yes",
+  "floors": 1,
+  "floors_sure": false,
+  "colour": "#a8a08a",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Low old building with a door and steps, adverts of both neighbours on its wall"
+ },
+ {
+  "side": "right",
+  "order": 30,
+  "what": "building",
+  "from_m": 400,
+  "to_m": 407,
+  "name": "",
+  "kind": "retail",
+  "floors": 1,
+  "floors_sure": true,
+  "colour": "#3a3634",
+  "osm_way": null,
+  "shops": [
+   54
+  ],
+  "extra": [],
+  "photos": [
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Corner shop at the crossing, a big screen on the roof"
+ },
+ {
+  "side": "right",
+  "order": 31,
+  "what": "gap",
+  "from_m": 407,
+  "to_m": 411,
+  "name": "",
+  "kind": "",
+  "floors": null,
+  "floors_sure": false,
+  "colour": "",
+  "osm_way": null,
+  "shops": [],
+  "extra": [],
+  "photos": [
+   "right_07"
+  ],
+  "sure": true,
+  "note": "Side street at the crossing (at 410 m in OSM), end of the block"
+ }
+]
