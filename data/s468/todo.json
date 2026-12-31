@@ -72,6 +72,24 @@
    "since": "2026-12-31T12:31:37Z",
    "text": "School: no address",
    "more": "Add addr:street, addr:street:en, addr:city, addr:postcode. Its name is the older item here."
+  },
+  {
+   "way": 435955959,
+   "since": "2026-12-31T12:45:14Z",
+   "text": "Petrol station: street is gone",
+   "more": "Add addr:street=شەقامی بازنەیی مەلیک مەحمود"
+  },
+  {
+   "way": 1339507895,
+   "since": "2026-12-31T12:45:14Z",
+   "text": "School: address missing",
+   "more": "addr:street=شەقامی بازنەیی مەلیک مەحمود, addr:street:en=Malik Mahmud Ring Road, addr:city=سلێمانی, addr:postcode=46001"
+  },
+  {
+   "node": 8098017557,
+   "since": "2026-12-31T12:45:14Z",
+   "text": "SPORT CHEK: delete alt_name",
+   "more": "It repeats the Kurdish name in the old spelling."
   }
  ]
 }
