@@ -36,6 +36,42 @@
    "since": "2026-12-31T12:13:06Z",
    "text": "R14: floor count missing",
    "more": "Add building:levels when you can see it."
+  },
+  {
+   "node": 14536931514,
+   "since": "2026-12-31T12:31:37Z",
+   "text": "YAAQUB GROUP: Kurdish name",
+   "more": "name:ckb should be کۆمپانیای یعقوب, as on the sign (now یەعقوب)."
+  },
+  {
+   "node": 14536931516,
+   "since": "2026-12-31T12:31:37Z",
+   "text": "مریشکۆ: still there?",
+   "more": "On 9 November another board hangs here. If you don't know it's still open: remove name and cuisine, make it shop=yes."
+  },
+  {
+   "node": 14536931518,
+   "since": "2026-12-31T12:31:37Z",
+   "text": "مێگا فیڵد: still there?",
+   "more": "Since October another board hangs here. If you don't know it's still open: remove the names, make it shop=yes."
+  },
+  {
+   "node": 8098017557,
+   "since": "2026-12-31T12:31:37Z",
+   "text": "SPORT CHEK: old Kurdish spelling",
+   "more": "name:ckb and alt_name: سپۆرت چیک (now with Arabic ي and ك)."
+  },
+  {
+   "way": 435955959,
+   "since": "2026-12-31T12:31:37Z",
+   "text": "Petrol station: address",
+   "more": "Add addr:street:en=Malik Mahmud Ring Road and check the other address tags."
+  },
+  {
+   "way": 1339507895,
+   "since": "2026-12-31T12:31:37Z",
+   "text": "School: no address",
+   "more": "Add addr:street, addr:street:en, addr:city, addr:postcode. Its name is the older item here."
   }
  ]
 }
