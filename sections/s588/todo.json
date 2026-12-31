@@ -1,47 +1,4 @@
 {
  "title": "Ring Road at Shar Hospital",
- "first": [
-  {
-   "node": 14536309483,
-   "text": "مێدپلەس: medical supplies, not a pharmacy",
-   "more": "Its sign says it sells medical and laboratory supplies. Remove amenity=pharmacy and healthcare=pharmacy, add shop=medical_supply.",
-   "since": "2026-12-31T05:33:00Z"
-  },
-  {
-   "node": 14536309490,
-   "text": "Alia Decor: ئالیا, not تالیا",
-   "more": "The sign reads دیکۆرات ئالیا. Change name and name:ckb.",
-   "since": "2026-12-31T05:33:00Z"
-  },
-  {
-   "node": 14536309475,
-   "text": "چەرەساتی بەنێ, not بەنی",
-   "more": "The sign has the small v on the last letter. Change name and name:ckb.",
-   "since": "2026-12-31T05:33:00Z"
-  },
-  {
-   "node": 14536309477,
-   "text": "حاجی ڕەحیم 2, not رەحیم",
-   "more": "The sign has the mark under the ڕ. Change name and name:ckb.",
-   "since": "2026-12-31T05:33:00Z"
-  },
-  {
-   "node": 6354195288,
-   "text": "Planet GYM: add name and address",
-   "more": "name=Planet Gym Slemany, addr:street=شەقامی بازنەیی مەلیک مەحمود, addr:street:en=Malik Mahmud Ring Road, addr:city=سلێمانی, addr:postcode=46001",
-   "since": "2026-12-31T05:33:00Z"
-  },
-  {
-   "node": 5132270121,
-   "text": "Dunya Medical Academy: street name",
-   "more": "addr:street=شەقامی بازنەیی مەلیک مەحمود instead of Malik Mahmud Street, and addr:street:en=Malik Mahmud Ring Road.",
-   "since": "2026-12-31T05:33:00Z"
-  },
-  {
-   "way": 911574761,
-   "text": "paivin salon: add address",
-   "more": "It stands behind the mall. If its door is on a side street, use that street instead. addr:street=شەقامی بازنەیی مەلیک مەحمود, addr:street:en=Malik Mahmud Ring Road, addr:city=سلێمانی, addr:postcode=46001",
-   "since": "2026-12-31T05:33:00Z"
-  }
- ]
+ "first": []
 }
